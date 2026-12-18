@@ -40,3 +40,14 @@ Educational: Demonstrate the application of various data structures (queue, stac
 Simulation: Model the real-world behavior of a multi-level parking garage.
 Performance Analysis: Evaluate the efficiency of the simulation algorithm and data structures by measuring the average number of operations per second.
 This project is a valuable learning tool for understanding fundamental data structures, algorithms, and simulation techniques in computer science.
+
+## Project retrospective
+
+**Problem.** Different garage floors obey different ordering rules.
+
+**Engineering decision & trade-off.** Use queue, stack and circular list to model movement and departure.
+
+**What changed / evidence.** Educational simulation showcases distinct data-structure behaviors; no real parking optimization benchmark.
+
+**What I would do differently today.** Specify vehicle/capacity invariants and test full/empty floors; compare movement costs of alternative strategies.
+
